@@ -103,15 +103,6 @@ Simulation results, production input files, force field parameter files and the 
 - Data analysis and visualisation in Python and MATLAB
 - Critical assessment of numerical accuracy and simulation reliability
 
-## Key References
-
-- A. C. T. van Duin, S. Dasgupta, F. Lorant, W. A. Goddard III, "ReaxFF: A Reactive Force Field for Hydrocarbons," *J. Phys. Chem. A* 105, 9396 (2001).
-- G. Henkelman, H. Jónsson, "A dimer method for finding saddle points on high dimensional potential surfaces using only first derivatives," *J. Chem. Phys.* 111, 7010 (1999).
-- G. Henkelman, H. Jónsson, "Long time scale kinetic Monte Carlo simulations without lattice approximation and predefined event table," *J. Chem. Phys.* 115, 9657 (2001).
-- L. Xu, G. Henkelman, "Adaptive kinetic Monte Carlo for first-principles accelerated dynamics," *J. Chem. Phys.* 129, 114104 (2008).
-- S. T. Chill et al., "EON: software for long time simulations of atomic scale systems," *Model. Simul. Mater. Sci. Eng.* 22, 055002 (2014).
-- D. Furman, D. J. Wales, "Transforming the Accuracy and Numerical Stability of ReaxFF Reactive Force Fields," *J. Phys. Chem. Lett.* 10, 7215 (2019).
-
 ## Author
 
 **Vinay Parameshwar**
